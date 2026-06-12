@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #2d0b59, #4c1d95);
+  padding: 25px;
+  color: white;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar a {
+  display: block;
+  text-decoration: none;
+  color: white;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main Content */
+
+.content {
+  flex: 1;
+  padding: 40px;
+}
+
+/* Card */
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #6d28d9;
+}
+
+button {
+  background: #6d28d9;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #5b21b6;
+}
+
+/* Table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background: linear-gradient(90deg, #7c3aed, #06b6d4);
+  color: white;
+  padding: 15px;
+}
+
+td {
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+/* Reports */
+
+.report-box {
+  background: #eef2ff;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border-left: 5px solid #6d28d9;
+}
+
+.report-box h3 {
+  color: #4c1d95;
+  margin-bottom: 8px;
+}
+
+.report-box p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
